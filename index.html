@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>💖 تهنئة 💖</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  background:linear-gradient(#ff9ecb,#ffcfe6);
+  overflow:hidden;
+  font-family:Tahoma;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.card{
+  background:#ffc9c9;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(0,0,0,0.2);
+  z-index:2;
+}
+
+.cake{
+  font-size:60px;
+  animation:bounce 1s infinite;
+}
+
+@keyframes bounce{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
+}
+
+.name{
+  font-size:35px;
+  color:#f38daf;
+  font-weight:bold;
+  margin:10px 0;
+}
+
+.msg{
+  font-size:18px;
+  color:#333;
+}
+
+/* القلوب */
+.heart{
+  position:absolute;
+  font-size:20px;
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  from{transform:translateY(-10vh)}
+  to{transform:translateY(110vh)}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="cake">🎂</div>
+  <div class="name">Amoon </div>
+  <div class="msg">
+    كل عام وانتِ أجمل ما في حياتي 🌹<br>
+    ربي يسعدك ويحقق كل أحلامك ❤️
+  </div>
+</div>
+
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+for(let i=0;i<50;i++){
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="💖";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(3+Math.random()*5)+"s";
+  document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
